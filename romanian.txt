@@ -1,0 +1,10 @@
+săptămână/week
+an/year
+astăzi/today
+mâine/tomorrow
+ieri/yesterday
+calendar/calendar
+secundă/second
+oră/hour
+minut/minute
+ceas/clock

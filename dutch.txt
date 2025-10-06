@@ -1,0 +1,4 @@
+schaduw/shadow
+schoorsteen/chimney
+wolk/cloud
+lade/drawer
