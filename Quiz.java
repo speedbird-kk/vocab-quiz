@@ -86,8 +86,8 @@ public class Quiz {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        Quiz dutchQuiz = new Quiz("dutch.txt", 2);
+        Quiz romanianQuiz = new Quiz("romanian.txt", 2);
         
-        dutchQuiz.runQuiz(sc, false);
+        romanianQuiz.runQuiz(sc, false);
     }
 }
